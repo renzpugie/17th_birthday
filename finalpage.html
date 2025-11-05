@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title> [PAGE 7] Briana's 17th Birthday Letter </title>
+    <link rel="stylesheet" type="text/css" href="styles.css">
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            height: 100vh;
+            background: #f4f4f4;
+        }
+
+        .button_recording {
+            background-color: #4CAF50;
+            color: white;
+            padding: 12px 20px;
+            border: none;
+            border-radius: 8px;
+            font-size: 16px;
+            cursor: pointer;
+        }
+
+        button:hover {
+            background-color: #45a049;
+        }
+  </style>
+</head>
+<body>
+    
+    <p class="secondLetter_paragraph">
+        I hope you really enjoyed your special day. I lovee you a lot and I'm sure I'm going home right now (I was supposed to sent this on your birthday mismo hehehe but I was smiling) with a smile on my face as well. 
+        <br><br><br>
+        <span style="display: block; text-align: center;">All My Love, <br> 
+        Lawrence :)))</span>
+    </p>
+
+    <div class="button_div_finalpage">
+        <a class="button" href="thirdLetter.html" target="_self"> Go Back </a>
+    </div>
+
+        <button class="button_recording" id="playBtn"> i lovee you! </button>
+
+        <audio id="voice" src="iloveyouu.m4a"></audio>
+<script>
+            const audio = document.getElementById("voice");
+            const playBtn = document.getElementById("playBtn");
+
+            playBtn.addEventListener("click", () => {
+            if (audio.paused) {
+                audio.play();
+                playBtn.textContent = "⏸ Pause";
+            } else {
+                audio.pause();
+                playBtn.textContent = "i lovee you!";
+            }
+            });
+
+            // Optional: Reset button text when audio ends
+            audio.addEventListener("ended", () => {
+            playBtn.textContent = "i lovee you!";
+            });
+        </script>
+
+</body>
+</html>

@@ -1,0 +1,111 @@
+
+html, body {
+  overflow: hidden;
+}
+
+body {
+  background-image: url("background.png");
+  background-size: cover;         /* Makes it fill the screen */
+    background-repeat: no-repeat;   /* Prevents tiling */
+    background-position: center;    /* Centers the image */
+    height: 100vh;     
+    width: 100vw;             /* Ensures full viewport height */
+    margin: 10;    
+    display: flex;                 /* Enable flexbox */
+    justify-content: center;       /* Center horizontally */
+    align-items: center;           /* Center vertically */   
+}
+
+.firstLetter_paragraph, .secondLetter_paragraph {
+  font-size: 35px;
+  text-align: justify;
+  padding: 150px; 
+  font-family: "Patrick Hand", cursive;
+}
+
+.button_div_introduction {
+  position: fixed;     /* Sticks it to the viewport */
+  bottom: 20px;        /* Distance from bottom */
+  right: 20px;         /* Distance from right */
+  z-index: 1000;       /* Ensures it stays on top of other elements */
+}
+
+.button_div_finalpage {
+  position: fixed;     /* Sticks it to the viewport */
+  bottom: 20px;        /* Distance from bottom */
+  left: 20px;         /* Distance from right */
+  z-index: 1000;  
+}
+
+.button_div {
+  position: fixed;
+  bottom: 20px;
+  width: 100%;            /* span full width */
+  display: flex;
+  justify-content: space-between; /* push buttons to left and right */
+  padding: 0 20px;         /* spacing from edges */
+  box-sizing: border-box;
+  z-index: 1000;
+}
+
+/* your existing button styles below (unchanged) */
+.button { 
+  background: lightblue;
+  padding: 20px;
+  align-items: center;
+  background-color: #FFFFFF;
+  border: 1px solid rgba(0, 0, 0, 0.1);
+  border-radius: .25rem;
+  box-shadow: rgba(0, 0, 0, 0.02) 0 1px 3px 0;
+  box-sizing: border-box;
+  color: rgba(0, 0, 0, 0.85);
+  cursor: pointer;
+  display: inline-flex;
+  font-family: system-ui,-apple-system,system-ui,"Helvetica Neue",Helvetica,Arial,sans-serif;
+  font-size: 16px;
+  font-weight: 600;
+  justify-content: center;
+  line-height: 1.25;
+  margin: 0;
+  min-height: 3rem;
+  padding: calc(.875rem - 1px) calc(1.5rem - 1px);
+  position: relative;
+  text-decoration: none;
+  transition: all 250ms;
+  user-select: none;
+  -webkit-user-select: none;
+  touch-action: manipulation;
+  vertical-align: baseline;
+  width: auto;
+}
+
+.button {
+  background-color: #f8f9fa;
+  border: 1px solid #f8f9fa;
+  border-radius: 4px;
+  color: #3c4043;
+  cursor: pointer;
+  font-family: arial,sans-serif;
+  font-size: 14px;
+  height: 36px;
+  line-height: 27px;
+  min-width: 54px;
+  padding: 0 16px;
+  text-align: center;
+  user-select: none;
+  -webkit-user-select: none;
+  touch-action: manipulation;
+  white-space: pre;
+}
+
+.button:hover {
+  border-color: gray;
+  box-shadow: rgba(0, 0, 0, .1) 0 1px 1px;
+  background-color: #636B2F;
+  color: white;
+}
+
+.button:focus {
+  border-color: #4285f4;
+  outline: none;
+}
